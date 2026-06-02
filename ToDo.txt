@@ -1,1 +1,2 @@
 1. add on github
+After cloaning in local device .
